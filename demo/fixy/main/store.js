@@ -10,7 +10,7 @@ function defaultData() {
     settings: {
       userName: 'You',
       workspaceName: 'My Team',
-      baseUrl: 'http://localhost:8000/v1',
+      baseUrl: 'http://localhost:8081/v1',
       apiKey: '',
       model: '',
       temperature: 0.4,

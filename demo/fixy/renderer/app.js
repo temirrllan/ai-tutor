@@ -64,7 +64,7 @@ async function init() {
   });
   document.addEventListener('mousedown', (e) => { if ($('.pop') && !e.target.closest('.pop')) closePop(); });
   const s = S.state.settings;
-  if (!s.model && !s.apiKey && s.baseUrl === 'http://localhost:8000/v1') setTimeout(() => openSettings('model'), 400);
+  if (!s.model && !s.apiKey && s.baseUrl === 'http://localhost:8081/v1') setTimeout(() => openSettings('model'), 400);
 }
 
 function onEvent(ev) {
@@ -1068,7 +1068,7 @@ function renderTab(tab) {
   const formObj = () => Object.fromEntries(new FormData($('#f')).entries());
   if (tab === 'model') {
     box.innerHTML = `<h3>Модель</h3><form class="form" id="f">
-      <div class="field"><label>API URL (OpenAI-совместимый)</label><input type="text" name="baseUrl" value="${esc(s.baseUrl)}" placeholder="http://localhost:8000/v1" />
+      <div class="field"><label>API URL (OpenAI-совместимый)</label><input type="text" name="baseUrl" value="${esc(s.baseUrl)}" placeholder="http://localhost:8081/v1" />
         <div class="help">Ваша дообученная модель за любым OpenAI-совместимым сервером: vLLM <code>…/v1</code>, Ollama <code>http://localhost:11434/v1</code>, LM Studio <code>http://localhost:1234/v1</code>, llama.cpp, TGI, OpenRouter…</div></div>
       <div class="row"><div class="field"><label>Модель</label><input type="text" name="model" value="${esc(s.model)}" list="ml" placeholder="my-finetune" /><datalist id="ml"></datalist></div>
         <div class="field"><label>API ключ</label><input type="password" name="apiKey" value="${esc(s.apiKey)}" placeholder="необязательно" /></div></div>
