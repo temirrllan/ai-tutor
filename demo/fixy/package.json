@@ -1,0 +1,38 @@
+{
+  "name": "fixy",
+  "productName": "Fixy",
+  "version": "0.1.0",
+  "description": "AI teammates desktop app",
+  "main": "main/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --mac",
+    "icons": "node scripts/build-icons.js"
+  },
+  "build": {
+    "appId": "app.fixy.desktop",
+    "productName": "Fixy",
+    "files": [
+      "main/**",
+      "renderer/**",
+      "preload.js",
+      "package.json",
+      "node_modules/**"
+    ],
+    "mac": {
+      "category": "public.app-category.productivity",
+      "extendInfo": {
+        "NSMicrophoneUsageDescription": "Fixy records meetings so your bots can take notes and follow up."
+      }
+    }
+  },
+  "dependencies": {
+    "dompurify": "^3.5.1",
+    "marked": "^18.4.1"
+  },
+  "devDependencies": {
+    "@tabler/icons": "^3.56.0",
+    "electron": "^45.6.2",
+    "electron-builder": "^26.18.0"
+  }
+}
