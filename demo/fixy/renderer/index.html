@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self' file:; script-src 'self' file:; style-src 'self' file: 'unsafe-inline'; img-src 'self' file: data: blob: https:; media-src 'self' blob:; connect-src 'self'" />
+  <title>Fixy</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div id="app">
+    <aside id="sidebar"></aside>
+    <main id="main"></main>
+    <section id="panel" hidden></section>
+  </div>
+  <div id="overlay"></div>
+  <div id="toasts"></div>
+  <script src="../node_modules/marked/lib/marked.umd.js"></script>
+  <script src="../node_modules/dompurify/dist/purify.min.js"></script>
+  <script src="icons.js"></script>
+  <script src="blob.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

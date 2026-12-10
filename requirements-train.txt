@@ -1,0 +1,7 @@
+# Дообучение (GPU): torch уже стоит в Kaggle/на сервере.
+transformers>=5
+accelerate
+safetensors
+sentencepiece
+flash-linear-attention
+causal-conv1d
